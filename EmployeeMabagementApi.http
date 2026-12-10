@@ -1,0 +1,11 @@
+@EmployeeMabagementApi_HostAddress = http://localhost:5074
+
+GET {{EmployeeMabagementApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{EmployeeMabagementApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
